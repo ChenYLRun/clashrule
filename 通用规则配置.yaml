@@ -28,7 +28,7 @@ dns:
     - DOMAIN-SUFFIX,msftconnecttest.com,real-ip
     - DOMAIN-SUFFIX,msftncsi.com,real-ip
     - DOMAIN-KEYWORD,stun,real-ip
-    - DOMAIN-KEYWORD,+.100718.xyz,real-ip
+    - DOMAIN-SUFFIX,100718.xyz,real-ip
     - MATCH,fake-ip
   default-nameserver:
     - 223.5.5.5
@@ -40,16 +40,16 @@ dns:
       - https://dns.alidns.com/dns-query
       - https://doh.pub/dns-query
     "geosite:geolocation-!cn":
-      - "https://dns.google/dns-query#节点选择"
-      - "https://1.1.1.1/dns-query#节点选择"
+      - "https://dns.google/dns-query#🌍 国外"
+      - "https://1.1.1.1/dns-query#🌍 国外"
 
   nameserver:
     - https://dns.alidns.com/dns-query
     - https://doh.pub/dns-query
 
   fallback:
-    - "https://dns.google/dns-query#节点选择"
-    - "https://1.1.1.1/dns-query#节点选择"
+    - "https://dns.google/dns-query#🌍 国外"
+    - "https://1.1.1.1/dns-query#🌍 国外"
 
   fallback-filter:
     geoip: true
@@ -286,8 +286,8 @@ rules:
   - SRC-IP-CIDR,10.0.0.32/27,DIRECT
   - SRC-IP-CIDR,10.0.0.64/26,DIRECT
   - SRC-IP-CIDR,10.0.0.128/25,DIRECT
-  - DOMAIN-KEYWORD,opencode.ai,🎯 直连
-  - DOMAIN-KEYWORD,dmm.co.jp,日本-故转
+  - DOMAIN-SUFFIX,opencode.ai,🎯 直连
+  - DOMAIN-SUFFIX,dmm.co.jp,日本-故转
   - RULE-SET,My-Direct / Domain,🎯 直连
   - RULE-SET,Private / Domain,🎯 直连
   - RULE-SET,Private / IP,🎯 直连,no-resolve
@@ -302,8 +302,8 @@ rules:
   - RULE-SET,Epic / Domain,🎮 Game
   - RULE-SET,EA / Domain,🎮 Game
   - RULE-SET,UBI / Domain,🎮 Game
-  - RULE-SET,Apple / Domain,🍎 Apple
   - RULE-SET,Apple-CN / Domain,🎯 直连
+  - RULE-SET,Apple / Domain,🍎 Apple
   - RULE-SET,Microsoft / Domain,🎯 直连
   - RULE-SET,Google / Domain,🇬 Google
   - RULE-SET,Google / IP,🇬 Google,no-resolve
